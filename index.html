@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tetris</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="side-panel left-panel">
+            <div class="info-box">
+                <h2>SCORE</h2>
+                <div id="score" class="value">0</div>
+            </div>
+            <div class="info-box">
+                <h2>LINES</h2>
+                <div id="lines" class="value">0</div>
+            </div>
+            <div class="info-box">
+                <h2>LEVEL</h2>
+                <div id="level" class="value">1</div>
+            </div>
+        </div>
+
+        <div class="main-panel">
+            <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            <div id="game-over-screen" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <button id="restart-btn-overlay" class="btn primary-btn">Play Again</button>
+            </div>
+            <div id="pause-screen" class="overlay hidden">
+                <h2>PAUSED</h2>
+                <button id="resume-btn-overlay" class="btn primary-btn">Resume</button>
+            </div>
+        </div>
+
+        <div class="side-panel right-panel">
+            <div class="info-box">
+                <h2>NEXT</h2>
+                <canvas id="next-canvas" width="120" height="120"></canvas>
+            </div>
+            <div class="controls-box">
+                <button id="pause-btn" class="btn">Pause</button>
+                <button id="restart-btn" class="btn">Restart</button>
+            </div>
+            <div class="instructions">
+                <p><strong>Controls</strong></p>
+                <p>&larr; &rarr; Move</p>
+                <p>&uarr; Rotate</p>
+                <p>&darr; Soft Drop</p>
+                <p>Space Hard Drop</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
